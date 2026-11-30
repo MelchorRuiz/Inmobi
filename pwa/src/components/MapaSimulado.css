@@ -1,0 +1,161 @@
+.map-simulation-box {
+  position: relative;
+  height: 580px;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.map-watermark-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.map-controls-zoom {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.map-controls-zoom button {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #334155;
+}
+
+.map-controls-zoom button:hover {
+  background: #f1f5f9;
+}
+
+.map-attribution {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 10px;
+  color: #64748b;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2px 6px;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+/* Estilo base de los pines con casita y precio */
+.pin-casa-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #3E9B94;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  border: 2px solid #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+/* Tema específico azul para el mapa de Rentas */
+.pin-rent-theme {
+  background: #2563eb !important;
+}
+
+.pin-icon-home {
+  font-size: 12px;
+}
+
+.pin-price-text {
+  letter-spacing: -0.3px;
+}
+
+/* Efecto hover y selección */
+.pin-casa-container:hover, 
+.pin-seleccionado {
+  transform: scale(1.1);
+  border-color: #ffffff;
+  z-index: 9999;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.pin-rent-theme.pin-seleccionado,
+.pin-rent-theme:hover {
+  background: #1d4ed8 !important;
+}
+
+.map-floating-carousel {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 1000;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.mini-thumb-card {
+  background: #ffffff;
+  padding: 6px 10px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-width: 150px;
+  border: 1.5px solid transparent;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.mini-thumb-card img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.thumb-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.thumb-precio {
+  font-size: 12px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.thumb-zona {
+  font-size: 10px;
+  color: #64748b;
+}
+
+.selected-thumb-custom {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
